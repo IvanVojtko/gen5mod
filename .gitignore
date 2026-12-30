@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Build output: contains private keys and copyrighted firmware, never commit it
+recovery_out/
+my_package/
+usb/
+private/
+work/
+security_force/
+RESCUE_stock_*/
+ssh_host_*
+id_*
+
+# Firmware
+DAUDIOPLUS_M/
+*.ver
+*.img
+*.ext4
+*.rom
+*.zip
