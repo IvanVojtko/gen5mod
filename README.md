@@ -59,13 +59,13 @@ Copy **everything inside** `~/my_package/usb` to the top level of an empty FAT32
 Read all steps before you start.
 
 1. Switch the unit off and take out the SD card. It holds the maps, and the unit might pick up an update from it.
-2. Install the complete, unmodified **old** firmware from another USB drive through the normal update menu. This brings back the old bootloader.
-3. Check it: with **no** USB drive inserted, hold **POWER+MAP** while the unit starts (POWER+HOME on some units).
+2. Install the complete, unmodified **old** firmware from another USB drive through the engineering update menu. Normal update doesn't allow downgrades. This brings back the old bootloader.
+3. Check it: with **no** USB drive inserted, hold **POWER+MAP** and press with a pin small restart button on front of the unit (POWER+HOME on some units). Keep in mind that power button turns off screen so what I usually do is I just turn off the screen with power button and then POWER + MAP + restart button and that also turns on screen so I can see what is happening.
    - `RSA signature failed` means the new bootloader is still there. **Stop here.**
    - A "file not found" type of error means the old bootloader is back. Continue.
-4. Insert the drive with the package and start again holding POWER+MAP. It erases and writes **without asking**.
-   Keep the power stable until it shows `SUCCESS`, then remove the drive.
-5. Let it start; one or two extra restarts are normal. Join your Wi-Fi.
+4. Insert the drive with the package and start again holding POWER+MAP+reset. It erases and writes **without asking**.
+   Keep the power stable until it shows `SUCCESS`, then remove the drive. It may take 15 minutes. At the end it will ask you to remove USB drive. Be patient, it takes really long time.
+5. Let it start; one or two extra restarts are normal. Unit will start but after few seconds reboot to Quick boot menu. This will take 10-15 minutes. Be patient, don't interrupt, wait for your car screen to fully load. Join your Wi-Fi.
 6. Check the camera, radio and steering wheel buttons. The downgrade in step 2 may also downgrade the unit's controller (MICOM), which this package does not update.
 7. Switch off, put the SD card back and start again. **Decline any update it offers:** a normal update removes SSH and ADB, and a newer
    bootloader closes this route again.
